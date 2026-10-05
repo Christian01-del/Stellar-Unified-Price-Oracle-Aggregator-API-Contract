@@ -34,6 +34,8 @@ from services.common.events import iter_from_postgres
 from services.common.events import TOPIC_PRICE_SUBMITTED
 from services.common.synthetic import generate_submissions
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("anomaly-detector.server")
 
