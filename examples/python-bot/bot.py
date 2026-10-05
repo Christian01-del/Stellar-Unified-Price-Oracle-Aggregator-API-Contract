@@ -5,6 +5,8 @@ import time
 from stellar_sdk import Keypair, Network, SorobanServer, TransactionBuilder, scval
 from stellar_sdk.account import Account
 
+import utils.transport
+import utils.session
 DECIMALS = 7
 
 
